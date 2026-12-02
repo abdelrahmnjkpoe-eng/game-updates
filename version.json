@@ -1,16 +1,26 @@
 {
-  "version": "1.2.15",
-  "build": 18,
+  "version": "1.2.16",
+  "build": 19,
   "force": true,
-  "downloadUrl": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.15/Stellar.Warfare.Setup.1.2.15.exe",
-  "downloadUrlAndroid": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.15/Stellar.Warfare.Setup.1.2.15.apk",
-  "minApp": "1.2.15",
+  "downloadUrl": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.16/Stellar.Warfare.Setup.1.2.16.exe",
+  "downloadUrlAndroid": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.16/Stellar.Warfare.Setup.1.2.16.apk",
+  "minApp": "1.2.16",
   "notes": {
     "ar": [
-      "دخول جوجل للكمبيوتر والموبايل وإصلاح شريط القدرة"
+      "قائد جديد في انتظارك: القائد عبد الرحمن بيشرحلك كل حاجة وقصة جديدة",
+      "أعداء جدد وأسراب بتهاجمك حتى في معارك الزعماء",
+      "زعماء بيفتحوا بوابات في الفضاء وبتطلع منها وحوش",
+      "تحدّى شبحك: سابق أفضل جولة ليك أو جولة صاحبك",
+      "دخول بحساب جوجل يحفظ تقدمك على الكمبيوتر والموبايل",
+      "إصلاحات وتحسينات في الواجهة والرادار والإصابات"
     ],
     "en": [
-      "Google sign-in for desktop and mobile, special bar fix"
+      "A new commander awaits: Commander Abdelrahman guides you with a brand new story",
+      "New enemy squads attack you, even in boss fights",
+      "Bosses open portals in space and monsters pour out",
+      "Race your ghost: beat your best run or a friend's",
+      "Google sign-in keeps your progress on PC and mobile",
+      "Fixes and improvements to the HUD, radar and hits"
     ]
   }
 }
