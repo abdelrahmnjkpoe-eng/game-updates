@@ -1,7 +1,7 @@
 {
   "version": "1.2.15",
   "build": 18,
-  "force": false,
+  "force": true,
   "downloadUrl": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.15/Stellar.Warfare.Setup.1.2.15.exe",
   "downloadUrlAndroid": "https://github.com/abdelrahmnjkpoe-eng/game-updates/releases/download/v1.2.15/Stellar.Warfare.Setup.1.2.15.apk",
   "minApp": "1.2.15",
